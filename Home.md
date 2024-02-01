@@ -27,4 +27,9 @@ Berikut merupakan contoh penulisan heading
 
 # Mail to
 start with mailto:
-example [rahmamaulani26@gmail.com](mailto:rahmamaulani26@gmail.com) 
+example [text](mailto:)
+
+[rahmamaulani26@gmail.com](mailto:rahmamaulani26@gmail.com) 
+
+# TOC (Table of Content
+
