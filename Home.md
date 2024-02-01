@@ -24,3 +24,7 @@ Berikut merupakan contoh penulisan heading
 | Concept| Use it to provide conceptual information, answering the question "What is this?"|
 | Task | Use it to provide instructional informational, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional |
+
+# Mail to
+start with mailto:
+example [rahmamaulani26@gmail.com](mailto:rahmamaulani26@gmail.com) 
