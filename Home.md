@@ -37,7 +37,7 @@ example [text](mailto:)
 # Youtube Link
 <div align="left>
 <a href="https://youtu.be/68ddwfpXHrE?si=YUenDEF0bbQz8z9Z">
-<img src="https://youtu.be/68ddwfpXHrE?si=YUenDEF0bbQz8z9Z/" style="width:100%">
+<img src="https://youtu.be/68ddwfpXHrE?si=YUenDEF0bbQz8z9Z/ssimage.png" style="width:100%">
 </a>
 </div>
 
